@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: CostBar
+## Notes: Marca en la barra de poder de EllesmereUI lo que vas a gastar (maná, ira, energía...) y colorea la ira del guerrero según la actitud
+## Version: 2.0
+## Author: Rybun
+## X-License: MIT
+## Dependencies: EllesmereUI
+## OptionalDeps: EllesmereUIResourceBars, EllesmereUIUnitFrames
+## SavedVariables: CostBarDB, StancePowerDB
+## IconTexture: Interface\Icons\Spell_Holy_MagicalSentry
+
+CostBar.lua
+CostBar_Options.lua
